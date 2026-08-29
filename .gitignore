@@ -1,0 +1,25 @@
+# Build output
+/bin/
+/dist/
+/build/
+
+# CaimanDB runtime data
+/data/
+/wal/
+/logs/
+
+# Local configuration
+/configs/caimandb.conf
+
+# Go tooling
+*.test
+*.out
+coverage.out
+coverage.html
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
